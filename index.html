@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do You Trust Washington? A Class Opinion Survey</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper: #f6f7fa;
+  --card: #ffffff;
+  --ink: #14213d;
+  --muted: #4d5872;
+  --line: #d3d8e4;
+  --blue: #2347c5;
+  --red: #c0352b;
+  --on-blue: #ffffff;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0f1626;
+    --card: #17203a;
+    --ink: #eef1f8;
+    --muted: #aab3ca;
+    --line: #2d3860;
+    --blue: #7f9cff;
+    --red: #ff8076;
+    --on-blue: #0f1626;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+h1, h2, h3, .sans {
+  font-family: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+}
+main { max-width: 760px; margin: 0 auto; padding: 0 20px 64px; }
+section { padding-top: 56px; }
+h1 { font-size: clamp(2.1rem, 6vw, 3.4rem); line-height: 1.08; font-weight: 800; margin: 0 0 16px; letter-spacing: -0.02em; }
+h2 { font-size: 1.6rem; line-height: 1.2; font-weight: 800; margin: 0 0 12px; }
+h3 { font-size: 1.05rem; font-weight: 800; margin: 0 0 4px; }
+p { margin: 0 0 14px; max-width: 62ch; }
+a { color: var(--blue); }
+a:focus-visible, button:focus-visible, iframe:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+
+.byline { color: var(--muted); font-size: 1rem; padding-top: 28px; margin: 0; }
+.hero { padding-top: 24px; }
+.lede { font-size: 1.25rem; color: var(--muted); }
+
+/* The two bars that open the page */
+.compare { background: var(--card); border: 2px solid var(--ink); border-radius: 4px; padding: 22px; margin: 28px 0 22px; }
+.compare h2 { font-size: 1.15rem; margin-bottom: 16px; }
+.row { margin-bottom: 16px; }
+.row:last-of-type { margin-bottom: 8px; }
+.row .label { display: flex; justify-content: space-between; gap: 12px; font-size: 1rem; margin-bottom: 6px; }
+.track { height: 30px; background: var(--paper); border: 1px solid var(--line); }
+.fill { height: 100%; }
+.fill.federal { width: 26%; background: var(--red); }
+.fill.local { width: 47%; background: var(--blue); }
+.source { font-size: 0.9rem; color: var(--muted); margin: 10px 0 0; }
+
+.button {
+  display: inline-block; background: var(--blue); color: var(--on-blue);
+  font-family: "Libre Franklin", Arial, sans-serif; font-weight: 800;
+  padding: 14px 24px; border-radius: 4px; text-decoration: none; font-size: 1.05rem;
+}
+.button:hover { filter: brightness(1.1); }
+
+.facts { display: grid; gap: 14px; margin-top: 18px; }
+.fact { background: var(--card); border: 1px solid var(--line); border-left: 6px solid var(--blue); padding: 14px 18px; }
+.fact p { margin: 0; }
+.fact strong { font-family: "Libre Franklin", Arial, sans-serif; }
+
+.ballot { background: var(--card); border: 2px solid var(--ink); border-radius: 4px; padding: 12px; margin-top: 18px; }
+.ballot iframe { width: 100%; height: 1300px; border: 0; display: block; }
+.notice { padding: 20px; margin: 0; color: var(--red); font-family: "Libre Franklin", Arial, sans-serif; }
+.fallback { font-size: 0.95rem; color: var(--muted); margin-top: 12px; }
+
+.results { border: 2px dashed var(--line); padding: 24px; color: var(--muted); }
+.results p { margin: 0; }
+
+.sources { padding-left: 20px; font-size: 1rem; }
+.sources li { margin-bottom: 8px; }
+footer { max-width: 760px; margin: 0 auto; padding: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.95rem; }
+</style>
+</head>
+<body>
+<main>
+
+  <p class="byline sans">Government class project by YOUR NAME, period YOUR CLASS PERIOD</p>
+
+  <section class="hero">
+    <h1>Do you trust Washington?</h1>
+    <p class="lede">Americans trust their local and state governments more than the federal government. Do my classmates feel the same way? Take the 2-minute survey and help find out.</p>
+
+    <div class="compare">
+      <h2>What a national poll found</h2>
+      <div class="row">
+        <div class="label"><span>Trust the federal government</span><strong class="sans">26%</strong></div>
+        <div class="track"><div class="fill federal"></div></div>
+      </div>
+      <div class="row">
+        <div class="label"><span>Trust state and local government</span><strong class="sans">47%</strong></div>
+        <div class="track"><div class="fill local"></div></div>
+      </div>
+      <p class="source">Share of U.S. adults who trust each level of government some or a lot. Source: Gallup, May 2026.</p>
+    </div>
+
+    <a class="button" href="#survey">Take the survey</a>
+  </section>
+
+  <section>
+    <h2>What the research says</h2>
+    <p>I used polls from Pew Research Center and Gallup to write the survey questions. Here are three findings that shaped them.</p>
+    <div class="facts">
+      <div class="fact"><p><strong>72% of Americans</strong> had an unfavorable view of Congress in July 2026, according to Pew.</p></div>
+      <div class="fact"><p><strong>Majorities dislike both parties.</strong> Pew found 58% unfavorable toward the Democratic Party in fall 2026, and majorities view the Republican Party unfavorably too.</p></div>
+      <div class="fact"><p><strong>About a quarter of Americans</strong> said neither party represents their interests well, in a 2025 Pew report.</p></div>
+    </div>
+  </section>
+
+  <section id="survey">
+    <h2>The survey</h2>
+    <p>It is anonymous. Pick the answer that fits you best. Choose “Not sure” if you are unsure.</p>
+    <div class="ballot" id="ballot"></div>
+    <p class="fallback">Form not loading? <a id="formLink" href="#">Open the survey in a new tab.</a></p>
+  </section>
+
+  <section>
+    <h2>Results</h2>
+    <div class="results">
+      <p>Charts will go here after the survey closes. Check back soon.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why this matters in a representative democracy</h2>
+    <p>In a representative democracy, citizens vote for leaders who make decisions for them. Public opinion is one of the ways those leaders learn what people want. If many people distrust the government or feel no party speaks for them, that tells us something about how well the system is working.</p>
+  </section>
+
+  <section>
+    <h2>Sources</h2>
+    <ol class="sources">
+      <li>Pew Research Center. “Americans Continue to View Both the Republican and Democratic Parties Negatively.” 1 May 2026.</li>
+      <li>Pew Research Center. “A Year Ahead of the Midterms, Americans’ Dim Views of Both Parties.” 30 Oct. 2025.</li>
+      <li>Gallup. “Confidence in Federal Government Effectiveness Slides.” 2026.</li>
+    </ol>
+  </section>
+
+</main>
+<footer>Made for Government class. Survey answers are anonymous and used only for this project.</footer>
+
+<script>
+  // STEP: paste your Google Form link between the quotes below.
+  // Use the link from Send > the <> embed icon (the address after src=).
+  var FORM_URL = "PASTE_YOUR_FORM_LINK_HERE";
+
+  var box = document.getElementById("ballot");
+  var link = document.getElementById("formLink");
+  if (FORM_URL.indexOf("https://docs.google.com/forms") === 0) {
+    var frame = document.createElement("iframe");
+    frame.src = FORM_URL;
+    frame.title = "Class opinion survey";
+    frame.setAttribute("loading", "lazy");
+    box.appendChild(frame);
+    link.href = FORM_URL.replace("?embedded=true", "").replace("&embedded=true", "");
+  } else {
+    var msg = document.createElement("p");
+    msg.className = "notice";
+    msg.textContent = "The survey is not connected yet. Open index.html and paste your Google Form link where it says PASTE_YOUR_FORM_LINK_HERE.";
+    box.appendChild(msg);
+  }
+</script>
+</body>
+</html>
