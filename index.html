@@ -179,6 +179,15 @@ p { margin: 0 0 14px; max-width: 62ch; }
 .dot { width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--ink); background: transparent; padding: 0; cursor: pointer; transition: background 0.3s ease, transform 0.3s ease; }
 .dot.on { background: var(--red); transform: scale(1.25); }
 
+.compare-wrap { margin-top: 44px; }
+.compare-wrap h3 { font-family: "Libre Franklin", Arial, sans-serif; font-size: 1.25rem; font-weight: 800; margin: 0 0 6px; }
+.tbl-scroll { overflow-x: auto; border: 2px solid var(--ink); border-radius: 4px; background: var(--card); }
+table.cmp { border-collapse: collapse; width: 100%; min-width: 640px; font-size: 0.95rem; line-height: 1.45; }
+.cmp th, .cmp td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.cmp th { background: var(--ink); color: var(--paper); font-family: "Libre Franklin", Arial, sans-serif; font-weight: 800; }
+.cmp tbody tr:last-child td { border-bottom: 0; }
+.cmp td.q { font-weight: 600; }
+.cmp td.src { color: var(--muted); font-size: 0.85rem; }
 .sources { padding-left: 20px; font-size: 1rem; }
 .sources li { margin-bottom: 8px; }
 footer { max-width: 760px; margin: 0 auto; padding: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.95rem; }
@@ -246,16 +255,16 @@ footer { max-width: 760px; margin: 0 auto; padding: 20px; border-top: 1px solid 
 
   <section>
     <h2 class="reveal">Results</h2>
-    <p class="reveal">Here is what my classmates said. These results are based on 10 responses.</p>
+    <p class="reveal">Here is what my classmates said. These results are based on 12 responses.</p>
     <div class="carousel reveal" role="region" aria-roledescription="carousel" aria-label="Survey result charts">
       <div class="viewport" id="track" tabindex="0">
-        <figure class="pane"><img src="PieChart-1.png" alt="Pie chart: opinion of the Republican Party"></figure>
-        <figure class="pane"><img src="PieChart-2.png" alt="Pie chart: opinion of the Democratic Party"></figure>
-        <figure class="pane"><img src="PieChart-3.png" alt="Pie chart: opinion of Congress"></figure>
-        <figure class="pane"><img src="PieChart-4.png" alt="Pie chart: trust in the federal government"></figure>
-        <figure class="pane"><img src="PieChart-5.png" alt="Pie chart: which level of government is trusted most"></figure>
-        <figure class="pane"><img src="PieChart-6.png" alt="Pie chart: biggest problem facing the country"></figure>
-        <figure class="pane"><img src="PieChart-7.png" alt="Pie chart: whether either party represents your interests"></figure>
+        <figure class="pane"><img src="results-1.png" alt="Pie chart: opinion of the Republican Party"></figure>
+        <figure class="pane"><img src="results-2.png" alt="Pie chart: opinion of the Democratic Party"></figure>
+        <figure class="pane"><img src="results-3.png" alt="Pie chart: opinion of Congress"></figure>
+        <figure class="pane"><img src="results-4.png" alt="Pie chart: trust in the federal government"></figure>
+        <figure class="pane"><img src="results-5.png" alt="Pie chart: which level of government is trusted most"></figure>
+        <figure class="pane"><img src="results-6.png" alt="Pie chart: biggest problem facing the country"></figure>
+        <figure class="pane"><img src="results-7.png" alt="Pie chart: whether either party represents your interests"></figure>
       </div>
       <div class="controls">
         <button type="button" class="nav" id="prev" aria-label="Previous chart">&#8592;</button>
@@ -263,6 +272,25 @@ footer { max-width: 760px; margin: 0 auto; padding: 20px; border-top: 1px solid 
         <button type="button" class="nav" id="next" aria-label="Next chart">&#8594;</button>
       </div>
       <div class="dots" id="dots"></div>
+    </div>
+    <div class="compare-wrap reveal">
+      <h3>How my class compares to national polls</h3>
+      <p>The national numbers come from Pew Research Center and Gallup.</p>
+      <div class="tbl-scroll">
+        <table class="cmp">
+          <thead><tr><th>Question</th><th>My class (12 people)</th><th>National poll</th><th>Source</th></tr></thead>
+          <tbody>
+          <tr><td class="q">Opinion of the Republican Party</td><td>67% favorable, 8% unfavorable, 25% not sure</td><td>37% favorable, 61% unfavorable</td><td class="src">Pew, Sept. 28&ndash;Oct. 4, 2026</td></tr>
+          <tr><td class="q">Opinion of the Democratic Party</td><td>25% favorable, 58% unfavorable, 17% not sure</td><td>40% favorable, 58% unfavorable</td><td class="src">Pew, Sept. 28&ndash;Oct. 4, 2026</td></tr>
+          <tr><td class="q">Opinion of Congress</td><td>33% favorable, 17% unfavorable, 50% not sure</td><td>25% favorable, 72% unfavorable</td><td class="src">Pew, July 2026</td></tr>
+          <tr><td class="q">Trust in the federal government</td><td>8% a lot, 75% &ldquo;kinda,&rdquo; 17% not at all</td><td>26% trust it some or a lot</td><td class="src">Gallup, May 2026</td></tr>
+          <tr><td class="q">Level of government trusted most</td><td>67% state and local, 8% federal, 25% neither</td><td>47% trust state and local, 26% trust federal</td><td class="src">Gallup, May 2026</td></tr>
+          <tr><td class="q">Biggest problem facing the country</td><td>33% government and politics, 25% economy, 25% immigration, 17% other</td><td>29% government, 20% immigration, 11% economy, 8% inflation</td><td class="src">Gallup, Feb. 2026</td></tr>
+          <tr><td class="q">Does either party represent your interests?</td><td>58% Republicans, 8% Democrats, 33% neither</td><td>About 25% say neither party represents them well</td><td class="src">Pew, Oct. 2025</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="source">My percentages are rounded. The pollsters&rsquo; questions were worded a little differently from mine, so these are close comparisons, not exact ones.</p>
     </div>
   </section>
 
